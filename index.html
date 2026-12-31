@@ -270,11 +270,21 @@ ORDER BY spend DESC;</pre>
     <div class="pills"><a href="Trisha-Choudhary-Resume.pdf" download>Download resume</a><span>Languages, guitar, baking, films and anime</span></div>
   </div>
   <footer>
+    <div class="fgrid">
+      <div>
+        <span class="fst"><u></u>Mumbai based, happy to relocate</span>
+        <p class="fbig">Got numbers that need a <em>story</em>?</p>
+        <a class="fcta" href="mailto:trishachoudhary0410@gmail.com">Say hello <i>&#8599;</i></a>
+      </div>
+      <div><h4>Explore</h4><span class="fnav"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#toolkit">Toolkit</a></span></div>
+      <div><h4>Right now</h4><p class="fnow">Mumbai <b id="clock"></b> IST</p><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><a class="fres" href="Trisha-Choudhary-Resume.pdf" download>Resume (PDF) &#8595;</a></div>
+    </div>
+    <div class="ftick" aria-hidden="true"><b>Python <u>&#9650;</u> SQL <u>&#9650;</u> Power BI <u>&#9650;</u> R <u>&#9650;</u> Statistics <u>&#9650;</u> Machine learning <u>&#9650;</u> Finance <u>&#9650;</u> Risk <u>&#9650;</u> Business analysis <u>&#9650;</u> </b><b>Python <u>&#9650;</u> SQL <u>&#9650;</u> Power BI <u>&#9650;</u> R <u>&#9650;</u> Statistics <u>&#9650;</u> Machine learning <u>&#9650;</u> Finance <u>&#9650;</u> Risk <u>&#9650;</u> Business analysis <u>&#9650;</u> </b></div>
     <div class="fname" aria-hidden="true"><b>Trisha Choudhary &#10022; Finance &#10022; Risk &#10022; Data &#10022; </b><b>Trisha Choudhary &#10022; Finance &#10022; Risk &#10022; Data &#10022; </b></div>
+    <div class="fname out" aria-hidden="true"><b>Trisha Choudhary &#10022; Finance &#10022; Risk &#10022; Data &#10022; </b><b>Trisha Choudhary &#10022; Finance &#10022; Risk &#10022; Data &#10022; </b></div>
     <div class="frow">
-      <span class="fnav"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#toolkit">Toolkit</a></span>
-      <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
-      <span>Mumbai <b id="clock"></b> IST</span>
+      <span>&copy; 2026 Trisha Choudhary</span>
+      <span>Made with curiosity and a lot of spreadsheets</span>
       <a class="top" href="#hero">Back to top <i>&#8593;</i></a>
     </div>
   </footer>
@@ -832,6 +842,30 @@ footer{display:block;font-size:13px}
 @keyframes eq{50%{scale:1 .25}}
 #clock{color:var(--ink);font-variant-numeric:tabular-nums}
 .top i{display:inline-block;font-style:normal;color:#a8e6cf;animation:flt 1.2s ease-in-out infinite}
+/* footer v2: card, ticker, two name rows, glow */
+footer{position:relative;isolation:isolate;margin-top:90px;padding-top:0;border-top:0}
+footer::before{content:'';position:absolute;inset:auto -6vw -30px;height:300px;z-index:-1;pointer-events:none;background:radial-gradient(50% 100% at 50% 100%,#c4b5f536,transparent 70%),radial-gradient(35% 80% at 12% 100%,#f5a3bd30,transparent 70%),radial-gradient(35% 80% at 88% 100%,#a8e6cf30,transparent 70%);animation:aur 8s ease-in-out infinite alternate}
+@keyframes aur{to{transform:translateY(-24px) scaleX(1.12);opacity:.65}}
+.fgrid{display:grid;grid-template-columns:1.7fr 1fr 1fr;gap:30px;padding:34px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(135deg,#ffffff0d,#ffffff03)}
+.fgrid h4{font:500 11px Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);margin:0 0 14px}
+.fst{display:inline-flex;align-items:center;gap:9px;padding:7px 14px;border:1px solid var(--line);border-radius:99px;font-size:12px}
+.fst u{width:8px;height:8px;border-radius:50%;background:#a8e6cf;box-shadow:0 0 0 0 #a8e6cf99;animation:fpl 1.8s ease-out infinite}
+@keyframes fpl{to{box-shadow:0 0 0 10px #a8e6cf00}}
+.fbig{font:400 clamp(1.8rem,3.6vw,2.8rem)/1.1 'Instrument Serif',serif;color:var(--ink);margin:18px 0 20px}
+.fbig em{background:linear-gradient(90deg,#f5a3bd,#c4b5f5,#aed6f5);-webkit-background-clip:text;background-clip:text;color:transparent}
+.fcta{display:inline-block;padding:12px 22px;border-radius:99px;background:linear-gradient(90deg,#f5a3bd,#c4b5f5);color:#121011;font-weight:500;transition:transform .25s,box-shadow .25s}
+.fcta:hover{transform:translateY(-3px);box-shadow:0 10px 30px #f5a3bd55}.fcta i{display:inline-block;font-style:normal;transition:transform .25s}.fcta:hover i{transform:translate(3px,-3px)}
+.fnav a{display:block;margin:0;padding:6px 0;color:var(--ink);transition:color .25s,padding .25s}.fnav a:hover{padding-left:10px}
+.fnow{margin:0 0 14px;color:var(--dim)}
+.fres{display:block;margin-top:16px;color:var(--ink);transition:color .25s}.fres:hover{color:#a8e6cf}
+.ftick{overflow:hidden;white-space:nowrap;margin-top:26px;padding:12px 0;border-block:1px solid var(--line);font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+.ftick b{display:inline-block;font-weight:400;animation:fmq 30s linear infinite}.ftick u{text-decoration:none;color:#a8e6cf;margin:0 1.4em 0 .5em}
+.fname{margin:22px 0 0}
+.fname.out{margin:-.3em 0 26px}
+.fname.out b{font-size:clamp(2rem,6vw,5rem);background:none;-webkit-text-stroke:1px #eee8e440;animation-direction:reverse;animation-duration:34s}
+.frow{padding:16px 0 6px;border-top:1px solid var(--line)}
+@media(max-width:760px){.fgrid{grid-template-columns:1fr 1fr;padding:24px 20px;gap:24px}.fgrid>div:first-child{grid-column:1/-1}.frow{font-size:12px}}
+@media(prefers-reduced-motion:reduce){footer *,footer::before{animation:none!important}}
 main section.wrap{position:relative}
 .ddl{position:absolute;pointer-events:none;opacity:.34;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;animation:dsp 7s ease-in-out infinite}
 @keyframes dsp{50%{rotate:14deg;scale:1.12}}
